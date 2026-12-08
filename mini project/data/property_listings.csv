@@ -1,0 +1,81 @@
+listing_id,locality,bhk,area_sqft,price_lakhs,furnishing,amenities
+P001,Tambaram,1,2018,95,Unfurnished,Lift;Security;Parking
+P002,Velachery,1,1885,164,Unfurnished,Swimming Pool;Security
+P003,Chennai,1,691,80,Unfurnished,Lift;Parking
+P004,Anna Nagar,2,1966,191,Full,Swimming Pool;Security
+P005,Adyar,4,1706,96,Unfurnished,Security;Power Backup
+P006,Sholinganallur,3,1069,64,Unfurnished,Gym;Parking;Power Backup
+P007,Tambaram,1,1278,49,Semi,Gym;Parking;Power Backup
+P008,Chromepet,3,2152,36,Full,Parking;Garden
+P009,Anna Nagar,1,2492,121,Unfurnished,Garden;Children Play Area
+P010,Chromepet,3,1682,74,Full,Gym;Swimming Pool
+P011,Chennai,2,2083,99,Unfurnished,Lift;Security;Parking
+P012,Tambaram,4,1069,141,Full,Gym;Parking;Power Backup
+P013,Velachery,3,1227,78,Full,Garden;Children Play Area
+P014,Tambaram,2,1593,87,Unfurnished,Parking;Garden
+P015,Sholinganallur,3,2395,188,Full,Lift;Security;Parking
+P016,OMR,1,969,33,Semi,Swimming Pool;Security
+P017,Porur,1,932,170,Full,Gym;Parking;Power Backup
+P018,Adyar,4,1310,189,Semi,Security;Power Backup
+P019,Porur,2,1005,168,Full,Garden;Children Play Area
+P020,Chromepet,4,2338,174,Semi,Gym;Parking;Power Backup
+P021,Adyar,2,1543,151,Unfurnished,Lift;Parking
+P022,Tambaram,2,1785,65,Full,Swimming Pool;Security
+P023,Chromepet,1,1288,122,Full,Parking;Garden
+P024,Anna Nagar,3,2488,166,Unfurnished,Gym;Swimming Pool
+P025,Anna Nagar,3,2074,189,Semi,Gym;Swimming Pool
+P026,Porur,4,823,141,Unfurnished,Garden;Children Play Area
+P027,Anna Nagar,2,1539,52,Full,Garden;Children Play Area
+P028,Anna Nagar,2,813,120,Unfurnished,Lift;Parking
+P029,Chromepet,3,1500,29,Unfurnished,Gym;Parking;Power Backup
+P030,Porur,2,618,86,Full,Gym;Swimming Pool
+P031,Tambaram,4,2171,42,Full,Security;Power Backup
+P032,Velachery,4,2439,165,Unfurnished,Garden;Children Play Area
+P033,Anna Nagar,4,2475,79,Full,Lift;Security;Parking
+P034,Porur,4,1875,191,Semi,Parking;Garden
+P035,Anna Nagar,4,747,88,Unfurnished,Gym;Swimming Pool
+P036,OMR,1,1704,166,Unfurnished,Lift;Security;Parking
+P037,Chennai,1,1949,186,Unfurnished,Lift;Security;Parking
+P038,Tambaram,1,2260,109,Unfurnished,Lift;Security;Parking
+P039,Porur,4,938,163,Unfurnished,Parking;Garden
+P040,Adyar,4,2153,129,Unfurnished,Gym;Swimming Pool
+P041,Tambaram,4,1225,133,Semi,Parking;Garden
+P042,Chennai,1,624,128,Full,Gym;Parking;Power Backup
+P043,Tambaram,2,892,73,Full,Parking;Garden
+P044,Velachery,4,875,96,Semi,Lift;Security;Parking
+P045,Tambaram,4,2154,165,Unfurnished,Lift;Parking
+P046,Anna Nagar,1,2484,48,Unfurnished,Security;Power Backup
+P047,Sholinganallur,4,1485,79,Semi,Lift;Parking
+P048,Velachery,4,504,124,Semi,Parking;Garden
+P049,Porur,4,1926,167,Full,Parking;Garden
+P050,Velachery,2,1107,80,Unfurnished,Lift;Parking
+P051,OMR,1,602,174,Semi,Security;Power Backup
+P052,Chennai,1,2243,72,Unfurnished,Gym;Swimming Pool
+P053,Adyar,4,745,170,Unfurnished,Lift;Parking
+P054,Chromepet,1,1358,193,Full,Gym;Parking;Power Backup
+P055,Porur,2,1871,105,Unfurnished,Garden;Children Play Area
+P056,Sholinganallur,2,1875,190,Semi,Parking;Garden
+P057,OMR,1,519,142,Full,Gym;Swimming Pool
+P058,Tambaram,2,1536,92,Unfurnished,Gym;Parking;Power Backup
+P059,Tambaram,2,1256,97,Unfurnished,Parking;Garden
+P060,Anna Nagar,3,1752,192,Full,Lift;Parking
+P061,Anna Nagar,3,2408,194,Unfurnished,Security;Power Backup
+P062,Porur,1,2322,52,Full,Security;Power Backup
+P063,Porur,3,1738,78,Full,Gym;Parking;Power Backup
+P064,Adyar,3,1535,150,Semi,Lift;Parking
+P065,Tambaram,4,2198,95,Unfurnished,Lift;Parking
+P066,OMR,2,1804,92,Unfurnished,Parking;Garden
+P067,Anna Nagar,4,1648,27,Unfurnished,Gym;Swimming Pool
+P068,Velachery,1,2209,119,Full,Security;Power Backup
+P069,Sholinganallur,2,585,103,Semi,Lift;Parking
+P070,OMR,2,1896,88,Full,Gym;Swimming Pool
+P071,OMR,4,2494,183,Full,Security;Power Backup
+P072,Adyar,2,2499,70,Semi,Lift;Parking
+P073,Velachery,3,2102,130,Full,Lift;Security;Parking
+P074,Porur,2,2112,52,Semi,Lift;Parking
+P075,Medavakkam,2,908,142,Semi,Garden;Children Play Area
+P076,Adyar,2,548,193,Unfurnished,Swimming Pool;Security
+P077,OMR,3,2270,42,Semi,Gym;Parking;Power Backup
+P078,Anna Nagar,4,1891,162,Semi,Lift;Parking
+P079,Tambaram,3,865,173,Semi,Lift;Parking
+P080,Tambaram,4,1207,105,Semi,Gym;Swimming Pool
